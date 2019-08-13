@@ -1,5 +1,16 @@
 ## create_entity() accepts entity properties
 
+Current:
+```python
+create_request = northwind.entity_sets.Employees.create_entity()
+create_request.set(**employee_data)
+```
+
+Proposed:
+```python
+create_request = northwind.entity_sets.Employees.create_entity(**employee_data)
+```
+
 ## get rid of the need to access entity set proxies via the member entity_sets
 
 Current:
